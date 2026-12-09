@@ -1,0 +1,49 @@
+/* NeurIPS 2026 Atlanta Explorer additions */
+.doors.four { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) { .doors.four { grid-template-columns: 1fr; } }
+.door.ses:hover, .door.ses:focus-visible { border-color: #16a34a; }
+.door.ses .ic { background: color-mix(in srgb, #16a34a 14%, transparent); color: #16a34a; }
+.door.ses .go { color: #16a34a; }
+.scope { display: inline-flex; }
+.scopebar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+.paper .lnk.nc { color: #0369a1; background: #e0f2fe; }
+.paper .lnk.pst { color: #166534; background: #dcfce7; }
+.paper .lnk.sl { color: #6b21a8; background: #f3e8ff; }
+.paper .lnk.or { color: #8c1b13; background: #fdecea; }
+.paper .tagt.trk { color: #3f3f46; background: #f4f4f5; }
+.paper .tagt.out { display: none; }
+.paper .board { font-size: 12px; font-weight: 700; color: var(--ink); background: var(--panel-2); border-radius: 6px; padding: 2px 7px; }
+:root[data-theme="dark"] .paper .lnk.nc { background: #0c4a6e; color: #bae6fd; }
+:root[data-theme="dark"] .paper .lnk.pst { background: #14532d; color: #bbf7d0; }
+:root[data-theme="dark"] .paper .lnk.sl { background: #3b0764; color: #e9d5ff; }
+:root[data-theme="dark"] .paper .lnk.or { background: #3b1414; color: #fca5a5; }
+:root[data-theme="dark"] .paper .tagt.trk { background: #27272a; color: #e4e4e7; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .paper .lnk.nc { background: #0c4a6e; color: #bae6fd; } :root:not([data-theme="light"]) .paper .lnk.pst { background: #14532d; color: #bbf7d0; } :root:not([data-theme="light"]) .paper .lnk.sl { background: #3b0764; color: #e9d5ff; } :root:not([data-theme="light"]) .paper .lnk.or { background: #3b1414; color: #fca5a5; } :root:not([data-theme="light"]) .paper .tagt.trk { background: #27272a; color: #e4e4e7; } }
+/* home leaderboards */
+.boards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 30px; }
+@media (max-width: 860px) { .boards { grid-template-columns: 1fr; } }
+.lb { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
+.lb h3 { margin: 0 0 2px; font-size: 18px; }
+.lb .note { margin: 0 0 10px; color: var(--muted); font-size: 13.5px; }
+.lb a.all { display: inline-block; margin-top: 8px; font-size: 14px; font-weight: 700; text-decoration: none; }
+/* sessions */
+.sesgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+@media (max-width: 860px) { .sesgrid { grid-template-columns: 1fr; } }
+.sesday { grid-column: 1 / -1; margin: 12px 0 0; font-size: 16px; color: var(--muted); font-weight: 700; }
+.sescard { all: unset; cursor: pointer; display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
+.sescard:hover, .sescard:focus-visible, .sescard[aria-current="true"] { border-color: #16a34a; }
+.sescard .c { font-size: 12px; font-weight: 700; color: #16a34a; letter-spacing: .3px; text-transform: uppercase; }
+.sescard .nm { font-weight: 700; margin: 3px 0 4px; }
+.sescard .tm { font-size: 13.5px; color: var(--muted); }
+.sescard .ct { font-size: 13.5px; margin-top: 6px; }
+.sescard .ct b { color: var(--ink); }
+.sesfilter { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0 6px; }
+.sesfilter .search { flex: 1 1 320px; margin: 0; }
+.sesfilter .search input { padding-top: 11px; padding-bottom: 11px; }
+.pager { display: flex; gap: 10px; align-items: center; margin-top: 12px; color: var(--muted); font-size: 14px; }
+.sesinst { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.sesinst .ia { all: unset; cursor: pointer; font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); color: var(--muted); }
+.sesinst .ia:hover { border-color: #16a34a; }
+.backlink { display: inline-block; margin: 0 0 6px; font-size: 14px; font-weight: 700; text-decoration: none; }
+.rk2 { display: flex; gap: 16px; flex-wrap: wrap; }
+.rankbox .of a { color: inherit; }

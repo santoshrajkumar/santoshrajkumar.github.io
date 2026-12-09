@@ -68,4 +68,14 @@ python3 -I scripts/assemble.py . neurips.json
 
 Validation helpers: `validate_sample.py`, `compare_passes.py`. Remainder handling: `make_rest_batches.py`, `title_screen.py`. Author prior: `author_prior.py` (OpenAlex), `author_prior_s2.py` (Semantic Scholar).
 
+## Atlanta Explorer (`atlanta/`)
+
+Every paper presented in Atlanta (all tracks: 1,777 papers, 1,521 main track), searchable by institution, topic, session and author, with poster boards, links to the posters and slides uploaded to neurips.cc, and rankings for all papers, DSC papers and core DSC papers. DSC labels are the ones above (main track only). Research areas are the unofficial NeurIPS 2026 Explorer clusters; the 36 papers without one get the nearest cluster by embedding. Data snapshot 2026-12-08 (`raw/snapshot-2026-12-08/`, not committed); times are converted to Eastern Time.
+
+```bash
+python3 -I scripts/fetch.py raw/snapshot-2026-12-08
+venv/bin/python -I scripts/atlanta/build.py raw/snapshot-2026-12-08 neurips.json work atlanta 2026-12-08
+python3 -I scripts/atlanta/assemble.py atlanta raw/snapshot-2026-12-08
+```
+
 Unofficial project, not affiliated with or endorsed by the NeurIPS Foundation. Format adapted from the [NeurIPS 2026 Explorer](https://github.com/juevn/neurips2026) by Jueun Kim.

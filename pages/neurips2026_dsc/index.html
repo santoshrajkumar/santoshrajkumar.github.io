@@ -351,6 +351,13 @@ span.chip.ia { cursor: default; color: var(--muted); }
 .criteria details[open] summary h2::before { content: '▾ '; }
 .criteria summary .more { color: var(--muted); font-size: 14px; }
 .criteria details[open] summary { margin-bottom: 10px; }
+/* link to the Atlanta Explorer */
+.tabs a.cityTab { color: #16a34a; }
+.atlbanner { display: flex; align-items: center; gap: 12px; max-width: 760px; margin: 22px auto 0; padding: 12px 16px; border: 1px solid color-mix(in srgb, #16a34a 45%, var(--line)); border-radius: 14px; background: color-mix(in srgb, #16a34a 7%, var(--bg)); color: var(--ink); text-decoration: none; font-size: 15px; line-height: 1.45; }
+.atlbanner:hover { border-color: #16a34a; }
+.atlbanner .k { flex: none; font-size: 11px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; color: #fff; background: #16a34a; border-radius: 999px; padding: 3px 9px; }
+.atlbanner .go { flex: none; margin-left: auto; font-weight: 700; color: #16a34a; white-space: nowrap; }
+@media (max-width: 860px) { .tabs a.cityTab { display: none; } }
 </style>
 </head>
 <body>
@@ -361,6 +368,7 @@ span.chip.ia { cursor: default; color: var(--muted); }
       <a href="#/institutions" data-tab="institutions">Institutions</a>
       <a href="#/topics" data-tab="topics">Topics &amp; papers</a>
       <a href="#/authors" data-tab="authors">Authors</a>
+      <a href="atlanta/" class="cityTab" title="Every paper presented in Atlanta, all tracks">Atlanta ↗</a>
     </div>
   </div>
 </nav>
@@ -374,6 +382,7 @@ span.chip.ia { cursor: default; color: var(--muted); }
       <p>The <span class="ntech"></span> main-track papers on control, system identification, estimation, learned dynamics and safety certificates, picked from the <span class="nall"></span> accepted NeurIPS 2026 papers (<span class="ncore"></span> core, the rest adjacent). Three&nbsp;ways&nbsp;in:</p>
       <div class="stats" id="stats"></div>
     </div>
+    <a class="atlbanner" href="atlanta/"><span class="k">New</span><span><b>Atlanta Explorer:</b> all 1,777 papers presented in Atlanta (every track), searchable by institution, topic, session and author, with poster boards, posters and rankings for all papers and DSC papers.</span><span class="go">Open →</span></a>
     <div class="doors">
       <a class="door inst" href="#/institutions">
         <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 5l9 5"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 20h18"/></svg></span>
@@ -564,6 +573,7 @@ span.chip.ia { cursor: default; color: var(--muted); }
   </section>
   <footer class="sitefoot">
     <p class="mypaper">My NeurIPS 2026 paper: <a href="https://arxiv.org/abs/2611.11521" rel="noopener"><b>K-PWM: Control-Oriented Structured Bilinear World Models under Partial Observation</b></a><br>Atlanta Poster Session 2 · Wed, Dec 9, 16:30 EST · Hall C1</p>
+    <p class="sisters"><a href="atlanta/"><b>NeurIPS 2026 Atlanta Explorer</b></a> · every paper presented in Atlanta, by institution, topic, session and author.</p>
     <p class="sisters">Journal explorers: <a href="../pub_exp/lcss/">IEEE L-CSS Explorer</a> · <a href="../pub_exp/tac/">IEEE T-AC Explorer</a> · <a href="../pub_exp/ral/">IEEE RA-L Explorer</a> · <a href="../pub_exp/tro/">IEEE T-RO Explorer</a></p>
     <p>Sister site: <a href="../../cdc2026/"><b>CDC 2026 Explorer</b></a> · the full IEEE CDC 2026 program by institution, topic and author.</p>
     <p>Built by: <a href="https://santoshrajkumar.github.io/" rel="noopener"><b>Santosh Rajkumar</b></a>, PhD Candidate, The Ohio State University</p>
