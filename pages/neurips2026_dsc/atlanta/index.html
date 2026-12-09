@@ -610,6 +610,11 @@ span.chip.ia { cursor: default; color: var(--muted); }
     <p class="sisters">Back to the <a href="../"><b>NeurIPS 2026 DSC Explorer</b></a> (all three cities) · Sister site: <a href="../../../cdc2026/">CDC 2026 Explorer</a></p>
     <p>Built by: <a href="https://santoshrajkumar.github.io/" rel="noopener"><b>Santosh Rajkumar</b></a>, PhD Candidate, The Ohio State University</p>
   </footer>
+  <p class="visits" style="text-align:center;margin:22px 0 0"><span id="visitBadge" hidden style="display:inline-flex;border-radius:4px;overflow:hidden;font:600 12px/20px Verdana,DejaVu Sans,sans-serif;color:#fff"><span style="background:#555;padding:0 7px">site visits</span><span class="vc" style="background:#16a34a;padding:0 7px"></span></span></p>
+  <script>(() => { const BASE = 321; /* displayed count = BASE + visits counted by hitscounter.dev */
+    fetch('https://hitscounter.dev/api/hit?url=' + encodeURIComponent('santoshrajkumar.github.io/pages/neurips2026_dsc/atlanta/') + '&output=json')
+      .then(r => r.json()).then(j => { const b = document.getElementById('visitBadge'); b.querySelector('.vc').textContent = (BASE + (j.total_hits || 0)).toLocaleString('en-US'); b.hidden = false; })
+      .catch(() => {}); })();</script>
   <p class="credit">format adapted from <a href="https://github.com/juevn/neurips2026" rel="noopener">source</a></p>
 </div>
 <div class="toast" id="toast" role="status"></div>
